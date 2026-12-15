@@ -1,0 +1,37 @@
+{
+  "actor": "docdanilodan",
+  "archived_at": "2026-12-15T12:43:25.786554+00:00",
+  "conclusion": "failure",
+  "created_at": "2026-12-15T12:42:43Z",
+  "event": "schedule",
+  "head_branch": "main",
+  "head_sha": "68ea209f2ca955b56e9648828ddb4639b9be2b9d",
+  "html_url": "https://github.com/docdanilodan/FINANCE_PLUS_GOLD_V.1.1/actions/runs/49542582888",
+  "jobs": [
+    {
+      "completed_at": "2026-12-15T12:43:15Z",
+      "conclusion": "failure",
+      "id": 152535403405,
+      "name": "archive",
+      "started_at": "2026-12-15T12:42:46Z",
+      "status": "completed",
+      "steps": [
+        {
+          "conclusion": "failure",
+          "name": "Archive new Gmail attachments from all configured profiles",
+          "number": 5,
+          "status": "completed"
+        }
+      ]
+    }
+  ],
+  "repository": "docdanilodan/FINANCE_PLUS_GOLD_V.1.1",
+  "run_attempt": 1,
+  "run_id": 49542582888,
+  "run_number": 457,
+  "schema_version": 1,
+  "status": "completed",
+  "updated_at": "2026-12-15T12:43:15Z",
+  "workflow_id": 344308948,
+  "workflow_name": "FinancePlus automatic Gmail archive"
+}
