@@ -1,0 +1,37 @@
+{
+  "actor": "docdanilodan",
+  "archived_at": "2026-12-28T23:00:22.928607+00:00",
+  "conclusion": "failure",
+  "created_at": "2026-12-28T22:59:21Z",
+  "event": "schedule",
+  "head_branch": "main",
+  "head_sha": "68ea209f2ca955b56e9648828ddb4639b9be2b9d",
+  "html_url": "https://github.com/docdanilodan/FINANCE_PLUS_GOLD_V.1.1/actions/runs/52404009604",
+  "jobs": [
+    {
+      "completed_at": "2026-12-28T23:00:09Z",
+      "conclusion": "failure",
+      "id": 162099375166,
+      "name": "reconcile",
+      "started_at": "2026-12-28T22:59:28Z",
+      "status": "completed",
+      "steps": [
+        {
+          "conclusion": "failure",
+          "name": "Reconcile Google Drive labels with FinancePlus policy",
+          "number": 5,
+          "status": "completed"
+        }
+      ]
+    }
+  ],
+  "repository": "docdanilodan/FINANCE_PLUS_GOLD_V.1.1",
+  "run_attempt": 1,
+  "run_id": 52404009604,
+  "run_number": 337,
+  "schema_version": 1,
+  "status": "completed",
+  "updated_at": "2026-12-28T23:00:09Z",
+  "workflow_id": 346884899,
+  "workflow_name": "FinancePlus Drive classification sync"
+}
