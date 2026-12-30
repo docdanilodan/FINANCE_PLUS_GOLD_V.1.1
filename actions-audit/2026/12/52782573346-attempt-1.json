@@ -1,0 +1,37 @@
+{
+  "actor": "docdanilodan",
+  "archived_at": "2026-12-30T15:38:31.673757+00:00",
+  "conclusion": "failure",
+  "created_at": "2026-12-30T15:37:31Z",
+  "event": "schedule",
+  "head_branch": "main",
+  "head_sha": "68ea209f2ca955b56e9648828ddb4639b9be2b9d",
+  "html_url": "https://github.com/docdanilodan/FINANCE_PLUS_GOLD_V.1.1/actions/runs/52782573346",
+  "jobs": [
+    {
+      "completed_at": "2026-12-30T15:38:18Z",
+      "conclusion": "failure",
+      "id": 163374964765,
+      "name": "archive-aruba",
+      "started_at": "2026-12-30T15:37:39Z",
+      "status": "completed",
+      "steps": [
+        {
+          "conclusion": "failure",
+          "name": "Archive Aruba mailboxes",
+          "number": 5,
+          "status": "completed"
+        }
+      ]
+    }
+  ],
+  "repository": "docdanilodan/FINANCE_PLUS_GOLD_V.1.1",
+  "run_attempt": 1,
+  "run_id": 52782573346,
+  "run_number": 543,
+  "schema_version": 1,
+  "status": "completed",
+  "updated_at": "2026-12-30T15:38:19Z",
+  "workflow_id": 344317182,
+  "workflow_name": "FinancePlus automatic Aruba archive"
+}
